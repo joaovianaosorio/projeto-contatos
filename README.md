@@ -2,7 +2,7 @@
 
 Aplicação desenvolvida em **Linguagem C** para controle, manipulação e persistência de uma carteira de clientes da empresa fictícia ACME S.A. O projeto utiliza **Lista Dinâmica** com alocação dinâmica de memória, modularização via Tipo Abstrato de Dados (TAD) e persistência de dados em arquivo binário (`contatos.bin`).
 
-Projeto avaliativo desenvolvido para a disciplina de **Estruturas de Dados 1 (EDA1)** do curso de Tecnologia em Análise e Desenvolvimento de Sistemas — **IFSP Campus Guarulhos**.
+Projeto avaliativo desenvolvido para a disciplina de **Estruturas de Dados** do curso de Tecnologia em Análise e Desenvolvimento de Sistemas — **IFSP Campus Guarulhos**.
 
 ---
 
